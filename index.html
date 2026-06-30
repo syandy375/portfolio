@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Minako Portfolio - 業務改善・Web制作・AI活用を学習中のポートフォリオサイト">
+  <title>Minako Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="#top" aria-label="Minako Portfolio トップへ">Minako Portfolio</a>
+      <p class="header-copy">業務改善・Web制作・AI活用を学習中</p>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#works">Works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-fade">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">Portfolio / Business Improvement / Web</p>
+          <h1>業務課題を整理し、使いやすい形にすることを大切にしています。</h1>
+          <p class="hero-text">
+            現在、職業訓練でWebマーケティング・Webデザイン・AI活用を学習中です。
+            これまでのIT・住宅関連業務の経験を活かし、業務改善や分かりやすい情報設計に関心があります。
+          </p>
+          <div class="button-group">
+            <button class="button button-primary" type="button" data-scroll-target="#works">制作物を見る</button>
+            <button class="button button-secondary" type="button" data-external-url="https://github.com/blacksyandy375">GitHubを見る</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-fade">
+      <div class="container section-grid">
+        <div class="section-heading">
+          <span class="section-label">Profile</span>
+          <h2>About</h2>
+        </div>
+        <div class="section-body content-card">
+          <p>
+            システムエンジニア、社内SE、総務事務、住宅会社での設計関連業務など、複数の職種を経験してきました。
+            現在は職業訓練でWeb制作、Webマーケティング、AI活用を学習しています。
+            業務の中で発生する課題を整理し、使いやすいツールや分かりやすい情報発信につなげることを目指しています。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-muted section-fade">
+      <div class="container">
+        <div class="section-heading center">
+          <span class="section-label">Learning & Experience</span>
+          <h2>Skills</h2>
+        </div>
+        <div class="skills-grid" aria-label="スキル一覧">
+          <article class="skill-card">
+            <h3>Web制作</h3>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>WordPress</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>業務改善</h3>
+            <ul>
+              <li>業務フロー整理</li>
+              <li>データ整理</li>
+              <li>Excel</li>
+              <li>GitHub</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>AI活用</h3>
+            <ul>
+              <li>ChatGPT</li>
+              <li>Codex</li>
+              <li>画像生成AI</li>
+              <li>プロンプト設計</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="section section-fade">
+      <div class="container">
+        <div class="section-heading center">
+          <span class="section-label">Projects</span>
+          <h2>Works</h2>
+        </div>
+        <div class="works-grid">
+          <article class="work-card">
+            <div class="work-card-header">
+              <p class="work-category">Business Improvement App</p>
+              <h3>Smart Asset Manager</h3>
+            </div>
+            <p>
+              社内備品の貸出状況を管理する業務改善Webアプリです。
+              備品登録、貸出管理、返却管理、検索・絞り込み、貸出履歴管理を実装しました。
+              Excelや口頭確認で発生しやすい備品管理の属人化を防ぐことを目的としています。
+            </p>
+            <div class="tech-list" aria-label="使用技術">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>LocalStorage</span>
+              <span>GitHub Pages</span>
+            </div>
+            <div class="card-actions">
+              <a class="button button-primary" href="https://syandy375.github.io/smart-asset-manager/" target="_blank" rel="noopener noreferrer">デモを見る</a>
+              <a class="button button-secondary" href="https://github.com/syandy375/smart-asset-manager" target="_blank" rel="noopener noreferrer">GitHubを見る</a>
+            </div>
+          </article>
+
+          <article class="work-card work-card-coming">
+            <div class="work-card-header">
+              <p class="work-category">Next Project</p>
+              <h3>Coming Soon</h3>
+            </div>
+            <p>次の制作物を追加予定です。</p>
+            <div class="card-actions">
+              <button class="button button-disabled" type="button" disabled>準備中</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-muted section-fade">
+      <div class="container contact-panel">
+        <div class="section-heading">
+          <span class="section-label">Contact</span>
+          <h2>Contact</h2>
+        </div>
+        <div class="contact-content">
+          <p>制作物や学習内容については、GitHubをご覧ください。</p>
+          <a class="button button-primary" href="https://github.com/blacksyandy375" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Minako Portfolio</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
